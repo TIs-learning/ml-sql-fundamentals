@@ -1,56 +1,81 @@
-Note: Belum Tersedia
 
-# MySQL
-Documenting Learning Database SQL
+## 🎯 Learning Outcomes
 
-# Roadmap
-Belajar MySQL dari nol adalah langkah yang sangat taktis, terutama untuk memperkuat fondasi pengolahan data sebelum masuk ke tahap analitik atau pemodelan. Memahami cara kerja database relasional akan mengubah cara Anda menstrukturkan informasi.
+Capaian Pembelajaran untuk week 1 SQL:
 
-Berikut adalah roadmap komprehensif untuk menguasai MySQL, dirancang agar Anda bisa langsung mengaplikasikannya ke dalam alur kerja data yang nyata.
-
-### Fase 1: Fondasi Pengambilan Data (Data Query Language)
-
-Fokus pertama adalah mengambil dan menyaring data yang sudah ada. Menguasai tahap ini memungkinkan Anda melakukan filterisasi awal di level database, sehingga proses analisis selanjutnya menjadi lebih ringan.
-
-* **Sintaks Dasar:** Memahami struktur `SELECT`, `FROM`, dan `WHERE`.
-* **Filter & Logika:** Menggunakan operator seperti `AND`, `OR`, `IN`, `BETWEEN`, dan `LIKE`.
-* **Penanganan Nilai Kosong:** Mengidentifikasi data yang hilang menggunakan `IS NULL` dan `IS NOT NULL` (konsep ini merupakan garda terdepan sebelum Anda melakukan operasi seperti pembersihan kolom pada tahap analisis lanjutan).
-* **Agregasi & Pengelompokan:** Menggunakan fungsi agregat (`COUNT`, `SUM`, `AVG`, `MAX`, `MIN`) dan mengelompokkan data dengan `GROUP BY` serta `HAVING`.
-
-### Fase 2: Relasi dan Penggabungan Data (Joins)
-
-Database relasional memecah data ke dalam banyak tabel untuk efisiensi. Fase ini krusial untuk menyatukan kembali informasi tersebut.
-
-* **Kunci Relasional:** Memahami konsep *Primary Key* (identitas unik sebuah baris) dan *Foreign Key* (referensi ke tabel lain).
-* **Tipe Penggabungan:** Menguasai `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, dan `FULL OUTER JOIN`. Logika struktural di sini sangat identik dengan operasi *merge* saat Anda menggabungkan berbagai dataset.
-
-### Fase 3: Pembuatan dan Manipulasi Data (DDL & DML)
-
-Setelah bisa mengambil data, Anda perlu tahu cara membuat wadahnya dan mengubah isinya.
-
-* **Data Definition Language (DDL):** Membuat dan memodifikasi struktur tabel menggunakan `CREATE TABLE`, `ALTER TABLE`, dan `DROP TABLE`. Memahami tipe data dasar di MySQL (seperti `INT`, `VARCHAR`, `DATE`, `FLOAT`).
-* **Data Manipulation Language (DML):** Menambah, mengubah, dan menghapus isi data menggunakan `INSERT INTO`, `UPDATE`, dan `DELETE`.
-
-### Fase 4: Teknik Analisis Lanjutan
-
-Fase ini memisahkan pengguna dasar dari mereka yang bisa melakukan manipulasi data tingkat lanjut langsung di dalam mesin database.
-
-* **Subqueries:** Menulis *query* di dalam *query* untuk logika bertingkat.
-* **Common Table Expressions (CTE):** Menggunakan klausa `WITH` untuk membuat tabel sementara yang membuat *query* kompleks menjadi lebih mudah dibaca dan di-debug.
-* **Window Functions:** Menggunakan `ROW_NUMBER()`, `RANK()`, dan `OVER()` untuk melakukan kalkulasi pada sekumpulan baris yang saling berhubungan tanpa menggabungkannya ke dalam satu baris (sangat berguna untuk data deret waktu atau peringkat).
-
-### Fase 5: Integrasi dengan Ekosistem Python
-
-Database jarang berdiri sendiri. Nilai aslinya muncul saat dihubungkan dengan bahasa pemrograman.
-
-* **Konektor Database:** Menggunakan *library* seperti `mysql-connector-python` atau `SQLAlchemy` untuk membangun jembatan komunikasi antara MySQL dan Python.
-* **Ekstraksi ke DataFrame:** Menjalankan *query* SQL dari Python dan menyimpan hasilnya langsung ke dalam struktur tabel. Dari titik ini, data yang sudah bersih dan terelasi siap didorong ke dalam *pipeline* algoritma klasifikasi atau regresi (seperti Random Forest atau Gradient Boosting) menggunakan *library* standar seperti Scikit-learn.
+- ✅ Menginstal dan mengonfigurasi PostgreSQL beserta GUI client (DBeaver) dari nol.
+- ✅ Memahami konsep relational database (tabel, baris, kolom, Primary Key vs Foreign Key).
+- ✅ Membuat skema tabel lengkap dengan constraints (PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL, CHECK) dan melakukan operasi DML dasar (INSERT, UPDATE, DELETE).
+- ✅ Mengambil, menyaring, dan mengurutkan data menggunakan SELECT, WHERE, operator logika/perbandingan, LIKE/ILIKE, IS NULL, dan CASE WHEN.
+- ✅ Meringkas data mentah menggunakan fungsi agregasi (COUNT, SUM, AVG, MIN, MAX), GROUP BY, dan HAVING.
+- ✅ Melakukan push catatan dan skrip .sql harian ke GitHub.
 
 ---
 
-### Saran Ekskusi Pembelajaran
+## 🛠️ Tech Stack
 
-* **Gunakan Dummy Data:** Mulailah dengan membuat tabel berisi *dummy data* sederhana, misalnya skema "Toko Online" dengan tabel Pelanggan, Produk, dan Transaksi. Jangan langsung berlatih menggunakan dataset produksi yang masif agar Anda bisa fokus pada pemahaman mekanika logika *query* tanpa merasa kewalahan.
-* **Eksplorasi Referensi Lokal:** *Channel* YouTube pendidikan seperti Indonesia Belajar memiliki seri video yang sangat terstruktur mengenai logika dasar database dan integrasinya, yang bisa menjadi pelengkap visual yang bagus selain membaca dokumentasi resmi atau buku teks.
+|Tool|Kegunaan|
+|----|--------|
+| PostgreSQL | Sistem database relasional utama (RDBMS) |
+| DBeaver (Community) | Aplikasi GUI untuk menulis & menjalankan query SQL |
+| VS Code | Editor untuk menulis catatan Markdown dan merapikan file .sql |
+| Git & GitHub | Version control dan penyimpanan progres belajar |
 
-Bagian mana dari roadmap ini yang ingin kita bahas lebih dalam pertama kali, atau apakah Anda ingin saya buatkan *script* SQL untuk membangun struktur database dan *dummy data* pertama Anda?
+---
+
+## 📅 Daily Activity (2 Hour/Day)
+| Hari | Topik | Materi & Tugas |
+|------|-------|----------------| 
+| Day 1 | Instalasi Environment & Konsep Relational DB | Study Material 01–02 |
+| Day 2 | Schema Basics (CREATE TABLE, Constraints) & DML | Study Material 03 + Arcane Quest Part 1 |
+| Day 3 | Core Querying (SELECT, ORDER BY, LIMIT, AS) | Study Material 04 + Arcane Quest Part 2 |
+| Day 4 | Filtering & Conditions (IN, BETWEEN, ILIKE, NULL) | Study Material 05 + Arcane Quest Part 3 |
+| Day 5 | Conditional Logic (CASE WHEN) & Fungsi Agregasi | Study Material 06 |
+| Day 6 | Grouping (GROUP BY, HAVING, WHERE vs HAVING) | Study Material 07 + Arcane Quest Part 4 |
+| Day 7 | Ujian Week 1 (Mini EDA Data Transaksi) | Arcane Quest Ujian |
+
+---
+
+## 📚 Study Materials
+| # | Topic | File |
+|---|-------|------|
+| 01 | Setup PostgreSQL, DBeaver & GitHub dari Nol | study-materials/part1-setup.md |
+| 02 | Konsep Relational Database, Tabel & PK/FK | study-materials/part2-rdbms-basics.md | 
+| 03 | Membuat Tabel, Constraints & Basic DML | study-materials/part3-ddl-dml.md | 
+| 04 | Core Querying & Formatting Dasar SQL | study-materials/part4-core-query.md | 
+| 05 | Filtering, Operator Logika, Pattern Matching & NULL | study-materials/part5-filtering.md |
+| 06 | Ekspresi Kondisional (CASE WHEN) & Agregasi | study-materials/part6-case-aggregation.md |
+| 07 | Grouping Data (GROUP BY & HAVING) | study-materials/part7-grouping.md |
+
+---
+
+## ⚔️ Arcane Quests
+
+| # | Quest | File | 
+|---|-------|------|
+| 01 | Quest Part 1 — Bangun Skema Tabel, Constraints, DML & Import CSV | quests/part1/README.md |
+| 02 | Quest Part 2 — Eksplorasi Katalog, Pagination & Order of Execution | quests/part2/README.md |
+| 03 | Quest Part 3 — Pencarian Data Kotor, ILIKE & Audit NULL |quests/part3/README.md |
+| 04 | Quest Part 4 — Segmentasi CASE WHEN & Rekap Metrik (GROUP BY/HAVING) | quests/part4/README.md |
+| 05 | Ujian Week 1 — Mini EDA Transaksi Mentah | quests/ujian/README.md |
+
+---
+
+## 📁 Folder Structure
+
+```plaintext
+ml-sql-week1-fundamentals/
+├── README.md                  <- Peta belajar Week 1
+├── data/
+│   └── seed_transactions.sql  <- Dataset latihan untuk di-import ke Postgres
+├── study-materials/
+│   ├── part1-setup.md
+│   └── ... (part2 s/d part7)
+├── quests/
+│   ├── part1/README.md
+│   ├── ...
+│   └── ujian/README.md
+└── solutions/                 <- Tempat menyimpan jawaban .sql milikmu
+    ├── quest1.sql
+    └── ujian_week1.sql
+```

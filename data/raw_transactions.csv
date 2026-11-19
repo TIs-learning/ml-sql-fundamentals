@@ -1,0 +1,61 @@
+trx_id,user_id,trx_date,product_name,product_category,customer_city,payment_method,quantity,total_amount,discount_amount,promo_code,status
+TRX001,101,2026-01-03 08:12:00,Laptop Ultrabook 14,Electronics,Jakarta,transfer,1,12500000.00,250000.00,NEWUSER10,completed
+TRX002,102,2026-01-04 10:25:00,Mouse Wireless Silent,Accessories,Bandung,ewallet,2,350000.00,,,completed
+TRX003,103,2026-01-05 14:40:00,Keyboard Mechanical RGB,Accessories,Surabaya,qris,1,850000.00,50000.00,PAYDAY20,completed
+TRX004,101,2026-01-07 19:05:00,Monitor 24 Inch IPS,Electronics,jakarta,credit_card,1,2100000.00,0.00,,completed
+TRX005,104,2026-01-08 11:30:00,Kursi Kerja Ergonomis,Furniture,,transfer,1,1850000.00,,,completed
+TRX006,105,2026-01-09 09:10:00,Mousepad Gaming XL,Accessories,Medan,ewallet,3,180000.00,30000.00,PROMO_INTERNAL,completed
+TRX007,106,2026-01-11 16:50:00,Webcam HD 1080p,Electronics,Yogyakarta,qris,1,420000.00,,,cancelled
+TRX008,107,2026-01-12 13:20:00,Meja Belajar Minimalis,Furniture,Bandung,transfer,1,,50000.00,NEWUSER10,completed
+TRX009,102,2026-01-14 20:15:00,Headset Noise Cancelling,Accessories,Bandung,ewallet,1,1150000.00,100000.00,FLASH50,completed
+TRX010,108,2026-01-15 08:45:00,USB Hub Type-C 7in1,,Jakarta,qris,2,280000.00,,,completed
+TRX011,109,2026-01-17 12:00:00,LAPTOP Gaming Pro 15,Electronics,"Jakarta ",credit_card,1,16500000.00,500000.00,PAYDAY20,completed
+TRX012,103,2026-01-18 17:30:00,SSD NVMe 1TB,Electronics,Surabaya,transfer,1,1350000.00,,,completed
+TRX012,103,2026-01-18 17:30:00,SSD NVMe 1TB,Electronics,Surabaya,transfer,1,1350000.00,,,completed
+TRX013,110,2026-01-20 10:05:00,Lampu Meja LED,Office,Medan,cod,2,240000.00,,,failed
+TRX014,101,2026-01-22 15:18:00,keyboard wireless compact,Accessories,,ewallet,1,450000.00,25000.00,FLASH50,completed
+TRX015,111,2026-01-24 21:40:00,Printer Inkjet All-in-One,Office,Yogyakarta,transfer,1,2450000.00,,,completed
+TRX016,104,2026-01-26 11:12:00,Stand Laptop Aluminium,Accessories,JAKARTA,QRIS,2,320000.00,0.00,,completed
+TRX017,112,2026-01-28 18:22:00,Mouse Gaming Macro,Accessories,Surabaya,ewallet,1,520000.00,,,pending
+TRX018,105,2026-01-31 09:15:00,Kertas HVS A4 5 Rim,Office,Medan,transfer,1,275000.00,,,completed
+TRX019,102,2026-01-31 15:40:00,Monitor 27 Inch 4K,Electronics,Bandung,credit_card,1,4800000.00,200000.00,PAYDAY20,completed
+TRX020,113,2026-01-31 22:10:00,Cable Organizer Box,Office,Jakarta,qris,3,195000.00,,,completed
+TRX021,106,2026-02-02 09:30:00,Tas Laptop Waterproof,Accessories,Yogyakarta,ewallet,1,310000.00,50000.00,PROMO_INTERNAL,completed
+TRX022,114,2026-02-03 14:15:00,Router WiFi 6 Dual Band,Electronics,Jakarta,transfer,1,,,,cancelled
+TRX023,101,2026-02-05 16:00:00,Mouse Ergonomic Vertical,Accessories,Jakarta,qris,1,390000.00,,,completed
+TRX024,115,2026-02-06 10:45:00,Rak Buku Kayu 4 Susun,Furniture,,cod,1,780000.00,,,completed
+TRX025,103,2026-02-08 13:50:00,laptop kerja bisnis 13,Electronics,Surabaya,transfer,1,11200000.00,300000.00,NEWUSER10,completed
+TRX026,107,2026-02-10 19:20:00,Keyboard Low Profile,Accessories,bandung,Ewallet,1,690000.00,,,completed
+TRX027,116,2026-02-11 08:05:00,Flashdisk 128GB USB 3.2,Accessories,Medan,qris,1,-50000.00,,,completed
+TRX028,108,2026-02-12 11:55:00,Adapter HDMI to USB-C,,Jakarta,ewallet,2,220000.00,15000.00,FLASH50,completed
+TRX029,109,2026-02-14 15:30:00,Kursi Gaming Kulit Sintetis,Furniture,Jakarta,credit_card,1,2750000.00,,,cancelled
+TRX030,104,2026-02-15 20:45:00,Meja Komputer Sudut,Furniture,Jakarta,transfer,1,2300000.00,150000.00,PAYDAY20,completed
+TRX031,117,2026-02-17 09:00:00,Speaker Bluetooth Portable,Electronics,,qris,1,640000.00,,,completed
+TRX032,102,2026-02-18 12:40:00,Webcam Ring Light Pro,Electronics,Bandung,ewallet,1,580000.00,0.00,,completed
+TRX033,110,2026-02-20 17:10:00,Pulpen Gel Hitam 1 Box,Office,Medan,cod,4,160000.00,,,completed
+TRX034,111,2026-02-21 14:25:00,SSD External 500GB,Electronics,Yogyakarta,transfer,1,980000.00,,,failed
+TRX035,105,2026-02-22 10:15:00,Headset Wireless Office,Accessories,Medan,qris,1,720000.00,40000.00,FLASH50,completed
+TRX035,105,2026-02-22 10:15:00,Headset Wireless Office,Accessories,Medan,qris,1,720000.00,40000.00,FLASH50,completed
+TRX036,112,2026-02-24 16:35:00,Cooling Pad Laptop 5 Fan,Accessories,Surabaya,ewallet,1,210000.00,20000.00,PROMO_INTERNAL,completed
+TRX037,118,2026-02-25 19:50:00,Monitor Arm Single Gas,Furniture,Jakarta,credit_card,2,960000.00,,,pending
+TRX038,106,2026-02-27 08:30:00,Whiteboard Magnetik 90x60,Office,Yogyakarta,transfer,1,,,,completed
+TRX039,101,2026-02-28 21:05:00,KEYBOARD Mechanical 75%,Accessories,"Jakarta ",ewallet,1,1100000.00,75000.00,PAYDAY20,completed
+TRX040,113,2026-03-01 11:20:00,Powerbank 20000mAh Fast,Electronics,Jakarta,qris,1,430000.00,,,completed
+TRX041,114,2026-03-02 15:45:00,Mouse Pad Kulit Deskmat,Accessories,jakarta,ewallet,2,260000.00,,,cancelled
+TRX042,107,2026-03-04 09:50:00,Kursi Lipat Kantor,Furniture,,transfer,2,840000.00,,,completed
+TRX043,103,2026-03-05 13:10:00,Microphone Condenser USB,Electronics,Surabaya,credit_card,1,890000.00,50000.00,FLASH50,completed
+TRX044,119,2026-03-06 18:00:00,Kabel LAN Cat6 10 Meter,,Bandung,cod,3,150000.00,,,completed
+TRX045,108,2026-03-08 10:35:00,Laptop Stand Adjustable,Accessories,Jakarta,QRIS,1,290000.00,,,completed
+TRX046,115,2026-03-09 14:55:00,Meja Lipat Portable,Furniture,Surabaya,ewallet,1,460000.00,,,failed
+TRX047,104,2026-03-10 16:40:00,Monitor 24 Inch Curved,Electronics,Jakarta,transfer,1,2350000.00,100000.00,PAYDAY20,completed
+TRX048,120,2026-03-11 20:10:00,mouse bluetooth mini,Accessories,,qris,1,175000.00,,,completed
+TRX049,109,2026-03-12 09:05:00,Server Mini Home Lab,Electronics,Jakarta,transfer,1,85000000.00,,,completed
+TRX050,111,2026-03-13 12:30:00,Binder Note Kulit A5,Office,Yogyakarta,ewallet,2,190000.00,25000.00,PROMO_INTERNAL,completed
+TRX051,116,2026-03-14 15:00:00,Keyboard Numeric Wireless,Accessories,Medan,qris,1,,,,pending
+TRX052,102,2026-03-15 17:45:00,Docking Station Dual HDMI,Electronics,Bandung,credit_card,1,1450000.00,0.00,,completed
+TRX053,117,2026-03-16 08:50:00,Pembersih Layar Kit,,Surabaya,ewallet,3,135000.00,,,completed
+TRX054,105,2026-03-17 11:15:00,Laptop Sleeve 14 Inch,Accessories,Medan,qris,1,165000.00,,,cancelled
+TRX055,118,2026-03-18 14:05:00,Kursi Bar Tinggi Studio,Furniture,,transfer,2,1600000.00,120000.00,NEWUSER10,completed
+TRX056,112,2026-03-19 19:30:00,SSD SATA 1TB,Electronics,Surabaya,ewallet,1,1050000.00,,,completed
+TRX057,119,2026-03-20 10:00:00,Kabel Charger Type-C 2m,Accessories,Bandung,qris,2,,,,completed
+TRX058,120,2026-03-21 16:20:00,Headset Gaming Surround,Accessories,Jakarta,Ewallet,1,680000.00,35000.00,FLASH50,completed

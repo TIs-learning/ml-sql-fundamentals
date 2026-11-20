@@ -197,4 +197,4 @@ Pastikan seluruh lingkungan belajarmu sudah terpasang dan terhubung dengan melak
 
 Sebelumnya -> [README.md](../README.md)
 
-Selanjutnya -> [konsep relational database, tabel & pk vs fk](./part2-rdbms-basics.md)
+Selanjutnya -> [konsep relational database, tabel & pk vs fk](./part2-rdbms-basic.md)

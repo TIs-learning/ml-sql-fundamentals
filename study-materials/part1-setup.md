@@ -31,22 +31,19 @@ Supaya gampang dibayangkan, anggap saja kamu sedang mengelola sebuah **Gudang Lo
 Saat kamu menjalankan perintah SQL nanti, komputer kita sebenarnya menjalankan dua program berbeda yang saling mengobrol lewat jalur jaringan lokal (`localhost`):
 
 ```mermaid
-graph LR
-    User["🧑‍💻 Kamu (ML Engineer)"]
-    Client["🖥️ DBeaver / Python\n(SQL Client - Meja Kerja)"]
-    Server["🗄️ PostgreSQL Server\n(Berjalan di Background\nPort: 5432)"]
-    Storage["💾 Hardisk / SSD\n(Penyimpanan Permanen Data)"]
+sequenceDiagram
+    autonumber
+    actor User as 🧑‍💻 Kamu (ML Engineer)
+    participant Client as 🖥️ DBeaver / Python<br/>(SQL Client)
+    participant Server as 🗄️ PostgreSQL Server<br/>(Background, Port 5432)
+    participant Storage as 💾 Hardisk / SSD<br/>(Penyimpanan Data)
 
-    User -- "1. Menulis perintah SQL" --> Client
-    Client -- "2. Mengirim query lewat localhost:5432" --> Server
-    Server -- "3. Mencari & menghitung data" --> Storage
-    Storage -- "4. Mengembalikan data mentah" --> Server
-    Server -- "5. Mengirim hasil tabel" --> Client
-    Client -- "6. Menampilkan tabel rapi" --> User
-
-    style Client fill:#d5e8d4,stroke:#82b366,stroke-width:2px
-    style Server fill:#ffe6cc,stroke:#d79b00,stroke-width:2px
-    style Storage fill:#e1d5e7,stroke:#9673a6,stroke-width:2px
+    User->>Client: Menulis perintah SQL
+    Client->>Server: Mengirim query lewat localhost:5432
+    Server->>Storage: Mencari & membaca data
+    Storage-->>Server: Mengembalikan data mentah
+    Server-->>Client: Mengirim hasil tabel
+    Client-->>User: Menampilkan tabel rapi
 ```
 
 -> **Poin penting untuk dipahami:**

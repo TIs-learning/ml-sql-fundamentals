@@ -143,11 +143,7 @@ graph TD
     S8["8. LIMIT / OFFSET\n(Potong jumlah baris yang ditampilkan)"]
 
     S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8
-
-    style S2 fill:#ffe6cc,stroke:#d79b00,stroke-width:2px
-    style S3 fill:#dae8fc,stroke:#6c8ebf,stroke-width:2px
-    style S4 fill:#ffe6cc,stroke:#d79b00,stroke-width:2px
-    style S5 fill:#d5e8d4,stroke:#82b366,stroke-width:2px
+    
 ```
 
 -> **Perhatikan langkah 4 dan 5!**
